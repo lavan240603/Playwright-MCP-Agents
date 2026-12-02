@@ -1,0 +1,17 @@
+- generic [ref=e168]:
+  - generic [ref=e169]: Swag Labs
+  - main [ref=e170]:
+    - form "Login" [ref=e174]:
+      - textbox "Username" [ref=e176]
+      - textbox "Password" [ref=e180]
+      - alert [ref=e184]:
+        - button "Dismiss error" [ref=e185] [cursor=pointer]
+        - text: "Epic sadface: You can only access '/inventory.html' when you are logged in."
+      - button "Login" [ref=e188] [cursor=pointer]
+    - generic [ref=e190]:
+      - generic [ref=e191]:
+        - heading "Accepted usernames are:" [level=4] [ref=e192]
+        - text: standard_userlocked_out_userproblem_userperformance_glitch_usererror_uservisual_user
+      - generic [ref=e193]:
+        - heading "Password for all users:" [level=4] [ref=e194]
+        - text: secret_sauce
